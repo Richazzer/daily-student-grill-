@@ -63,4 +63,4 @@ Build the Django endpoints the frontend's API client already calls: `/exams/` (w
 
 ## Author
 
-**Raphael Joseph (Rizz)** — Computer Engineering student, Dar es Salaam Institute of Technology. GitHub: [@Richazzer](https://github.com/Richazzer)
+**Raphael Joseph (Rizz)** — AI engineer and Business Information Technology student, University of Dar es Salaam. GitHub: [@Richazzer](https://github.com/Richazzer)
